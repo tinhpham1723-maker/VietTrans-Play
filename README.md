@@ -1,69 +1,115 @@
-🎮 VietTrans Play — v1.0.0 Beta
-🌐 Giới thiệu
-VietTrans Play là phần mềm hỗ trợ dịch màn hình game sang tiếng Việt theo thời gian thực, giúp người chơi trải nghiệm các tựa game nước ngoài mà không gặp rào cản ngôn ngữ.
+# 🎮 VietTrans Play 2 — v2.0.0 Beta
 
-Phần mềm hoạt động ngoại tuyến, không yêu cầu API trả phí.
+Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian thực. Chạy **ngoại tuyến**, **miễn phí**, không cần API trả phí.
 
-✨ Tính năng nổi bật
-Nhận dạng văn bản trên màn hình bằng công nghệ OCR.
+> **Nền tảng:** hiện chỉ hỗ trợ **Windows 10/11 (64-bit)**. Android, macOS và iOS **chưa phát hành**.
 
-Tự động dịch nội dung game sang tiếng Việt.
+## 📥 Tải xuống
 
-Hiển thị phụ đề trực tiếp trên màn hình game.
+| File | Dung lượng | Nội dung |
+|---|---|---|
+| [**VietTrans-Portable.zip**](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v2.0.0-beta/VietTrans-Portable.zip) | ~335 MB | Bản đầy đủ: dịch Anh/Trung → Việt, OCR, giọng Yến Nhi, 10 giọng VIVOS, giọng Windows |
+| [VietTrans-VieNeu-Voices.zip](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v2.0.0-beta/VietTrans-VieNeu-Voices.zip) | ~566 MB | *Tùy chọn:* thêm 25 giọng VieNeu theo vùng miền Bắc/Trung/Nam |
 
-Dịch ngoại tuyến, không cần kết nối Internet.
+Trang phát hành: https://github.com/tinhpham1723-maker/VietTrans-Play/releases/tag/v2.0.0-beta
+Mã SHA256 của từng file có trong phần mô tả của bản phát hành.
 
-Đọc phụ đề bằng giọng tiếng Việt Yến Nhi.
+## ✨ Có gì mới trong v2.0.0 Beta
 
-Tùy chỉnh vị trí và kích thước phụ đề.
+- **Thuyết minh theo cảm xúc:** có 10 sắc thái: Bình thường, Vui vẻ, Buồn, Tức giận, Sợ hãi, Ngạc nhiên, Khẩn cấp, Thì thầm, Nghiêm túc, Hào hứng.
+  - Ứng dụng tự nhận cảm xúc từ câu thoại, hoặc bạn tự chọn.
+  - Chỉnh được cường độ cảm xúc.
+- **Thêm giọng Việt offline:**
+  - 10 giọng VIVOS (nam và nữ).
+  - 25 giọng VieNeu theo vùng miền, gồm giọng kể chuyện và giọng phim (gói tùy chọn).
+  - Vẫn giữ giọng Yến Nhi và giọng Windows.
+- **Bảng "Chỉnh giọng" mới:**
+  - Lọc giọng theo giới tính và vùng miền.
+  - Chọn cảm xúc (tự động hoặc thủ công) và phong cách.
+  - Hai chế độ: Nhanh và Chất lượng cao.
+  - Chỉnh tốc độ, cao độ, âm lượng; nghe thử; lưu giọng yêu thích.
+- **Sửa lỗi thuyết minh:**
+  - Không còn bỏ chữ, đọc lặp câu cũ, đọc chồng câu, hay đọc nội dung cũ sau khi tua.
+  - Đọc đủ câu, đúng thứ tự.
+  - Tách các từ bị OCR dính liền.
+- **Giữ nguyên:** dịch Anh→Việt, Trung→Việt, OCR, giao diện, phím tắt F6–F11.
 
-Điều chỉnh tốc độ giọng đọc.
+## ✨ Tính năng chính
 
-Lưu lịch sử bản dịch.
+- Nhận dạng phụ đề trên màn hình (OCR): tiếng Anh, tiếng Trung giản thể và phồn thể, tiếng Việt.
+- Dịch ngoại tuyến Anh→Việt và Trung→Việt, hiển thị phụ đề tiếng Việt ngay trên game.
+- Tự đọc phụ đề tiếng Việt, có cảm xúc.
+- Chế độ "Tiếng Việt · Chỉ thuyết minh" cho game đã có phụ đề tiếng Việt.
+- Tự dịch menu, dịch một lần, dịch chữ trong ảnh, lưu lịch sử bản dịch.
+- Tùy chỉnh vị trí và cỡ phụ đề, tốc độ đọc.
 
-Hỗ trợ dịch văn bản trong hình ảnh.
+## 📖 Cài đặt và sử dụng
 
-📥 Tải xuống phần mềm
-Windows 10/11 — 64-bit
+1. Tải **VietTrans-Portable.zip**, rồi giải nén vào thư mục có đường dẫn ngắn, ví dụ `C:\VietTrans`.
+2. Mở `VietTrans Play 2\VietTransPlay2.exe`.
+   - Không cần cài Python hay môi trường lập trình.
+   - Máy cần .NET Framework 4.8 (có sẵn trên Windows 10 bản 1903 trở lên và Windows 11).
+3. Nếu Windows SmartScreen cảnh báo, bấm **More info**, rồi **Run anyway** (ứng dụng chưa được ký số).
+4. Chạy game ở chế độ **cửa sổ** hoặc **cửa sổ không viền**.
+5. Chọn **Ngôn ngữ game**, bấm **F9**, kéo chọn vùng phụ đề, rồi bấm **Enter**.
+6. Mở **Chỉnh giọng** để chọn giọng, cảm xúc và phong cách.
 
-TẢI VIETTRANS PLAY V1.0.0 BETA
+Bạn có thể bấm **Mở màn hình mẫu** để thử trước khi vào game.
 
-Phiên bản: v1.0.0-beta
+### Cài thêm giọng VieNeu (tùy chọn)
 
-Dung lượng: khoảng 310 MB
+1. Đóng VietTrans Play 2.
+2. Chạy `Tai-giong-VieNeu.cmd` trong thư mục ứng dụng. Công cụ sẽ tự tải gói từ GitHub, kiểm tra SHA256 và cài đặt.
+   - Nếu đã tải sẵn `VietTrans-VieNeu-Voices.zip`, kéo thả file đó vào `Tai-giong-VieNeu.cmd`.
+3. Khi dùng, giọng VieNeu cần khoảng 1,4 GB RAM và mất khoảng 1 giây cho mỗi câu trên CPU.
 
-Định dạng: ZIP Portable
+Muốn gỡ gói giọng VieNeu: xóa thư mục `engine\vieneu`.
 
-Chi phí: Miễn phí
+## ⌨️ Phím tắt (không cần Ctrl)
 
-📖 Hướng dẫn sử dụng
-Tải xuống file VietTrans-Portable.zip.
+| Phím | Chức năng |
+|---|---|
+| **F6** | Điều chỉnh vị trí phụ đề |
+| **F7** | Tự động dịch menu |
+| **F8** | Dịch một lần |
+| **F9** | Chọn vùng chữ gốc |
+| **F10** | Tạm dừng / Tiếp tục |
+| **F11** | Bật / Tắt tự đọc phụ đề |
 
-Giải nén toàn bộ file vào một thư mục.
+## 📱 Nền tảng
 
-Mở VietTrans.exe để khởi động phần mềm.
+| Nền tảng | Trạng thái |
+|---|---|
+| 🟢 Windows 10/11 (64-bit) | Đã phát hành Beta |
+| ⚪ Android | Chưa phát hành |
+| ⚪ macOS | Chưa phát hành |
+| ⚪ iOS | Chưa phát hành |
 
-Khởi động game ở chế độ cửa sổ hoặc cửa sổ không viền.
+## 📜 Giấy phép thành phần
 
-Chọn vùng văn bản cần nhận diện.
+Xem thư mục `licenses` trong bản tải về.
 
-Bật chức năng tự động dịch và bắt đầu trải nghiệm.
+| Thành phần | Giấy phép |
+|---|---|
+| Model dịch Argos/OPUS-MT | CC BY 4.0 |
+| CTranslate2 | MIT |
+| Tesseract | Apache-2.0 |
+| Piper | MIT |
+| espeak-ng | GPL-3.0 (có kèm link mã nguồn) |
+| Giọng Yến Nhi | MIT, cấu hình VAIS1000 CC BY 4.0 |
+| VieNeu-TTS và MOSS Audio Tokenizer | Apache-2.0 |
 
-⌨️ Phím tắt
-Phím tắt | Chức năng -- | -- F6 | Điều chỉnh vị trí phụ đề F7 | Tự động dịch menu F8 | Dịch một lần F9 | Chọn vùng chữ gốc F10 | Tạm dừng / Tiếp tục F11 | Bật / Tắt tự đọc phụ đề
-📱 Nền tảng hỗ trợ
-🟢 Windows: Đã phát hành Beta.
+**Giọng VIVOS dùng giấy phép CC BY-NC-SA 4.0, chỉ được dùng phi thương mại.**
 
-🟡 Android: Đang phát triển.
+## ⚠️ Lưu ý
 
-🟡 iOS: Dự kiến phát triển.
+- Đây là bản Beta, có thể còn lỗi.
+- Độ chính xác của bản dịch phụ thuộc vào chất lượng chữ và hình ảnh trong game.
+- Ứng dụng không gửi dữ liệu lên mạng. Cài đặt được lưu tại `%LOCALAPPDATA%\VietTransPlay`.
+- Bản cũ v1.0.0-beta vẫn còn trong mục [Releases](https://github.com/tinhpham1723-maker/VietTrans-Play/releases).
 
-⚠️ Lưu ý
-VietTrans Play hiện đang trong giai đoạn Beta nên có thể phát sinh lỗi trong quá trình sử dụng. Độ chính xác của bản dịch phụ thuộc vào chất lượng văn bản và hình ảnh trong game.
+---
 
-Mọi ý kiến đóng góp và báo cáo lỗi đều được hoan nghênh để giúp phần mềm ngày càng hoàn thiện.
-
-❤️ VietTrans Play
-Phá bỏ rào cản ngôn ngữ — Tận hưởng thế giới game theo cách của bạn.
+**❤️ VietTrans Play — Phá bỏ rào cản ngôn ngữ, tận hưởng thế giới game theo cách của bạn.**
 
 Miễn phí sử dụng. Mã nguồn ứng dụng không được công khai.
