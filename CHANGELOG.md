@@ -1,5 +1,15 @@
 # Nhật ký thay đổi — VietTrans Play
 
+## v2.0.0-beta.1 — 22/12/2026
+
+- **Cập nhật** trên thanh tiêu đề: mặc định kiểm tra GitHub lúc mở ứng dụng. Khi có phiên bản mới, nút đổi thành **Có bản mới**. Bạn có thể tắt kiểm tra tự động và kiểm tra thủ công bất cứ lúc nào.
+- Chỉ tải khi bạn đồng ý. Kiểm tra SHA-256 trước khi mở thư mục chứa ZIP. Nếu mất mạng, phần dịch ngoại tuyến vẫn hoạt động.
+- Bao gồm bảng điều khiển nổi, tùy chỉnh phụ đề và Auto Việt Hóa Menu. Tách vùng OCR phụ đề khỏi menu khi dùng đồng thời.
+
+**Nâng cấp lần đầu từ bản cũ:** tải `VietTrans-Portable.zip` bên dưới. Từ Beta 1 trở đi, chọn **Cập nhật → Tải bản mới** khi có thông báo. Sau khi tải xong, đóng VietTrans, giải nén vào cùng vị trí để thay thế các tệp cũ rồi mở lại `VietTrans Play 2\VietTransPlay2.exe`. Không xóa thư mục `engine` nếu đã cài thêm giọng.
+
+**Gói giọng tùy chọn:** [25 giọng VieNeu](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v2.0.0-beta/VietTrans-VieNeu-Voices.zip) không đổi, không cần tải lại.
+
 ## v2.0.0-beta — 22/12/2026
 
 ### Mới

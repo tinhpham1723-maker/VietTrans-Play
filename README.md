@@ -1,4 +1,4 @@
-# 🎮 VietTrans Play 2 — v2.0.0 Beta
+# 🎮 VietTrans Play 2 — v2.0.0-beta.1
 
 Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian thực. Chạy **ngoại tuyến**, **miễn phí**, không cần API trả phí.
 
@@ -8,11 +8,18 @@ Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian t
 
 | File | Dung lượng | Nội dung |
 |---|---|---|
-| [**VietTrans-Portable.zip**](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v2.0.0-beta/VietTrans-Portable.zip) | ~335 MB | Bản đầy đủ: dịch Anh/Trung → Việt, OCR, giọng Yến Nhi, 10 giọng VIVOS, giọng Windows |
+| [**VietTrans-Portable.zip**](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) | ~335 MB | Bản đầy đủ: dịch Anh/Trung → Việt, OCR, giọng Yến Nhi, 10 giọng VIVOS, giọng Windows |
 | [VietTrans-VieNeu-Voices.zip](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v2.0.0-beta/VietTrans-VieNeu-Voices.zip) | ~566 MB | *Tùy chọn:* thêm 25 giọng VieNeu theo vùng miền Bắc/Trung/Nam |
 
-Trang phát hành: https://github.com/tinhpham1723-maker/VietTrans-Play/releases/tag/v2.0.0-beta
-Mã SHA256 của từng file có trong phần mô tả của bản phát hành.
+Trang phát hành: https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest
+Mã SHA-256 của bản Portable nằm trong `SHA256SUMS.txt` ở trang phát hành.
+
+## 🔄 Cập nhật từ Beta 1
+
+- **Dùng lần đầu hoặc đang dùng bản cũ:** tải [bản Portable mới nhất](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) ở trên. Không cần tải lại gói giọng VieNeu nếu đã cài.
+- **Từ Beta 1:** ứng dụng kiểm tra GitHub khi mở. Chọn **Có bản mới → Tải bản mới**. Sau khi kiểm tra SHA-256, ứng dụng mở thư mục chứa ZIP. Đóng VietTrans, giải nén vào cùng vị trí, chọn thay thế rồi mở lại `VietTransPlay2.exe`.
+- Nhấn **Cập nhật** để kiểm tra thủ công hoặc tắt tự kiểm tra. Không có mạng vẫn dịch được.
+- Nhấn logo nổi để chỉnh nhanh phụ đề, giọng đọc và Auto Việt Hóa Menu. F9 chọn vùng phụ đề, F7 chọn vùng menu thủ công.
 
 ## ✨ Có gì mới trong v2.0.0 Beta
 
@@ -105,7 +112,7 @@ Xem thư mục `licenses` trong bản tải về.
 
 - Đây là bản Beta, có thể còn lỗi.
 - Độ chính xác của bản dịch phụ thuộc vào chất lượng chữ và hình ảnh trong game.
-- Ứng dụng không gửi dữ liệu lên mạng. Cài đặt được lưu tại `%LOCALAPPDATA%\VietTransPlay`.
+- Dịch và đọc chạy trên máy. Kiểm tra cập nhật chỉ kết nối GitHub, không gửi ảnh màn hình hay nội dung phụ đề. Cài đặt được lưu tại `%LOCALAPPDATA%\VietTransPlay`.
 - Bản cũ v1.0.0-beta vẫn còn trong mục [Releases](https://github.com/tinhpham1723-maker/VietTrans-Play/releases).
 
 ---
