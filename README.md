@@ -1,38 +1,28 @@
 # VietTrans Play
 
-**VietTrans Play** là ứng dụng dành cho Android (và trong quá trình phát triển cho iOS) giúp bạn
-chụp màn hình game, nhận dạng văn bản (OCR), dịch sang tiếng Việt và hiển thị bản dịch ngay lập tức dưới dạng phụ đề.
+## Giá»›i thiá»‡u
+VietTrans Play lÃ  pháº§n má»m dá»‹ch mÃ n hÃ¬nh game thÃ nh tiáº¿ng Viá»‡t thá»i gian thá»±c, há»— trá»£ nháº­n dáº¡ng vÄƒn báº£n OCR, dá»‹ch ngoáº¡i tuyáº¿n, hiá»ƒn thá»‹ phá»¥ Ä‘á», Ä‘á»c giá»ng nÃ³i. PhiÃªn báº£n beta hoÃ n toÃ n miá»…n phÃ­.
 
-### Các tính năng chính
-- **Chụp màn hình**: Nhấn phím tắt (default: `Ctrl + Shift + S`) để ghi lại vùng màn hình.
-- **Nhận dạng văn bản OCR**: Dùng ML Kit để phân tích hình ảnh và trích xuất văn bản.
-- **Dịch ngoại tuyến**: Dịch sang tiếng Việt bằng mô hình đã được cài sẵn, không cần kết nối mạng.
-- **Hiển thị phụ đề tiếng Việt**: Phụ đề xuất hiện như overlay ngay trên màn hình, có thể điều chỉnh vị trí, màu sắc, độ mờ.
-- **Đọc phụ đề bằng giọng nói**: Tùy chọn phát âm tự động khi phụ đề xuất hiện.
+## TÃ­nh nÄƒng
+- Dá»‹ch mÃ n hÃ¬nh game thá»i gian thá»±c
+- Nháº­n dáº¡ng vÄƒn báº£n OCR
+- Dá»‹ch ngoáº¡i tuyáº¿n
+- Hiá»ƒn thá»‹ phá»¥ Ä‘á» tiáº¿ng Viá»‡t
+- Äá»c giá»ng nÃ³i
+- CÃ¡c phÃ­m táº¯t:
+  - Ctrl+Shift+S: Báº¯t Ä‘áº§u/stop dá»‹ch
+  - Ctrl+Shift+L: Äá»c láº¡i
+  - Ctrl+Shift+H: Hiá»‡n/áº©n overlay
 
-### Yêu cầu hệ thống
-- **Windows 10/11** 64‑bit (để chạy phần gói portable trên máy tính).
-- **Android 8.0+** (để chạy ứng dụng trên điện thoại).
+## YÃªu cáº§u há»‡ thá»‘ng
+- Windows 10/11 64-bit
+- .NET 8.0 runtime
+- Java JDK 17 (Ä‘Ã£ cÃ i Ä‘áº·t)
 
-### Cài đặt & Sử dụng (phiên bản Windows Portable)
-1. Tải file `VietTrans-Portable.zip` từ trang Releases.
-2. Giải nén vào thư mục bất kỳ.
-3. Chạy `VietTrans-Play.exe`.
-4. Sử dụng phím tắt để bắt đầu.
+## Táº£i xuá»‘ng
+- **Windows**: Táº£i file [VietTrans-Portable.zip](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v1.0.0-beta/VietTrans-Portable.zip), giáº£i nÃ©n vÃ  cháº¡y VietTransPlay2.exe.
 
-### Hướng dẫn phím tắt
-- `Ctrl+Shift+S`: Chụp màn hình.
-- `Ctrl+Shift+O`: Tắt/điều khiển OCR.
-- `Ctrl+Shift+D`: Tắt/điều khiển dịch.
-- `Ctrl+Shift+R`: Tắt/điều khiển đọc thoại.
+- **Android / iOS**: Sáº¯p ra máº¯t.
 
-### Thông báo phiên bản
-> **Beta v1.0.0** – Đang trong giai đoạn thử nghiệm, một số tính năng có thể chưa hoàn thiện.
-
-### Phát triển
-- Android: đang được triển khai.
-- iOS: kế hoạch tiếp theo.
-
----
-
-Bạn có thể đóng góp, báo lỗi hoặc đề xuất tính năng trên trang GitHub.
+## PhiÃªn báº£n beta
+PhiÃªn báº£n hiá»‡n táº¡i lÃ  beta, hoÃ n toÃ n miá»…n phÃ­.
