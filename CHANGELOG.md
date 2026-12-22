@@ -1,5 +1,13 @@
 # Nhật ký thay đổi — VietTrans Play
 
+## v2.0.0-beta.2 — 22/12/2026
+
+**Chỉ cần tải một tệp `VietTrans-Portable.zip`.** Đã tích hợp 25 giọng VieNeu (15 Bắc, 2 Trung, 8 Nam), 10 giọng VIVOS và Yến Nhi. Tổng cộng 36 giọng đi kèm; giọng Windows tùy máy.
+
+- Giải nén vào đường dẫn ngắn, ví dụ `C:\VietTrans`, rồi mở `VietTrans Play 2\VietTransPlay2.exe`. Không chạy trực tiếp trong ZIP.
+- Vào **Chỉnh giọng** → **Giới tính: Tất cả** → **Tất cả vùng miền** để xem đầy đủ. VieNeu cần khoảng 1,4 GB RAM khi dùng.
+- Từ Beta 1: chọn **Cập nhật → Tải bản mới**. Khi tải xong, đóng ứng dụng, giải nén vào cùng vị trí và chọn thay thế tệp. Không cần cài riêng gói VieNeu.
+
 ## v2.0.0-beta.1 — 22/12/2026
 
 - **Cập nhật** trên thanh tiêu đề: mặc định kiểm tra GitHub lúc mở ứng dụng. Khi có phiên bản mới, nút đổi thành **Có bản mới**. Bạn có thể tắt kiểm tra tự động và kiểm tra thủ công bất cứ lúc nào.

@@ -1,4 +1,4 @@
-# 🎮 VietTrans Play 2 — v2.0.0-beta.1
+# 🎮 VietTrans Play 2 — v2.0.0-beta.2
 
 Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian thực. Chạy **ngoại tuyến**, **miễn phí**, không cần API trả phí.
 
@@ -8,15 +8,14 @@ Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian t
 
 | File | Dung lượng | Nội dung |
 |---|---|---|
-| [**VietTrans-Portable.zip**](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) | ~335 MB | Bản đầy đủ: dịch Anh/Trung → Việt, OCR, giọng Yến Nhi, 10 giọng VIVOS, giọng Windows |
-| [VietTrans-VieNeu-Voices.zip](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/download/v2.0.0-beta/VietTrans-VieNeu-Voices.zip) | ~566 MB | *Tùy chọn:* thêm 25 giọng VieNeu theo vùng miền Bắc/Trung/Nam |
+| [**VietTrans-Portable.zip**](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) | ~932 MB | Trọn bộ: OCR, dịch Anh/Trung → Việt, Yến Nhi, 10 VIVOS, 25 VieNeu và giọng Windows tùy máy |
 
 Trang phát hành: https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest
 Mã SHA-256 của bản Portable nằm trong `SHA256SUMS.txt` ở trang phát hành.
 
 ## 🔄 Cập nhật từ Beta 1
 
-- **Dùng lần đầu hoặc đang dùng bản cũ:** tải [bản Portable mới nhất](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) ở trên. Không cần tải lại gói giọng VieNeu nếu đã cài.
+- **Dùng lần đầu hoặc đang dùng bản cũ:** tải [bản Portable mới nhất](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) ở trên. Đã có sẵn 36 giọng, không cần tải gói riêng.
 - **Từ Beta 1:** ứng dụng kiểm tra GitHub khi mở. Chọn **Có bản mới → Tải bản mới**. Sau khi kiểm tra SHA-256, ứng dụng mở thư mục chứa ZIP. Đóng VietTrans, giải nén vào cùng vị trí, chọn thay thế rồi mở lại `VietTransPlay2.exe`.
 - Nhấn **Cập nhật** để kiểm tra thủ công hoặc tắt tự kiểm tra. Không có mạng vẫn dịch được.
 - Nhấn logo nổi để chỉnh nhanh phụ đề, giọng đọc và Auto Việt Hóa Menu. F9 chọn vùng phụ đề, F7 chọn vùng menu thủ công.
@@ -28,7 +27,7 @@ Mã SHA-256 của bản Portable nằm trong `SHA256SUMS.txt` ở trang phát h�
   - Chỉnh được cường độ cảm xúc.
 - **Thêm giọng Việt offline:**
   - 10 giọng VIVOS (nam và nữ).
-  - 25 giọng VieNeu theo vùng miền, gồm giọng kể chuyện và giọng phim (gói tùy chọn).
+  - 25 giọng VieNeu theo vùng miền, gồm giọng kể chuyện và giọng phim (tích hợp từ Beta 2).
   - Vẫn giữ giọng Yến Nhi và giọng Windows.
 - **Bảng "Chỉnh giọng" mới:**
   - Lọc giọng theo giới tính và vùng miền.
@@ -63,14 +62,9 @@ Mã SHA-256 của bản Portable nằm trong `SHA256SUMS.txt` ở trang phát h�
 
 Bạn có thể bấm **Mở màn hình mẫu** để thử trước khi vào game.
 
-### Cài thêm giọng VieNeu (tùy chọn)
+### Chọn giọng VieNeu
 
-1. Đóng VietTrans Play 2.
-2. Chạy `Tai-giong-VieNeu.cmd` trong thư mục ứng dụng. Công cụ sẽ tự tải gói từ GitHub, kiểm tra SHA256 và cài đặt.
-   - Nếu đã tải sẵn `VietTrans-VieNeu-Voices.zip`, kéo thả file đó vào `Tai-giong-VieNeu.cmd`.
-3. Khi dùng, giọng VieNeu cần khoảng 1,4 GB RAM và mất khoảng 1 giây cho mỗi câu trên CPU.
-
-Muốn gỡ gói giọng VieNeu: xóa thư mục `engine\vieneu`.
+Vào **Chỉnh giọng → Giới tính: Tất cả → Tất cả vùng miền**. Có 15 giọng Bắc, 2 giọng Trung và 8 giọng Nam. Khi sử dụng, VieNeu cần khoảng 1,4 GB RAM. Giải nén vào đường dẫn ngắn như `C:\VietTrans`.
 
 ## ⌨️ Phím tắt (không cần Ctrl)
 
