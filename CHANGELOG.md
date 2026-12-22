@@ -1,5 +1,27 @@
 # Nhật ký thay đổi — VietTrans Play
 
+## v2.0.0-beta.3 — 22/12/2026
+
+**Sửa lỗi đọc thuyết minh tiếng Việt.** Tải một tệp `VietTrans-Portable.zip`, đã có sẵn 36 giọng.
+
+### Sửa lỗi
+- **Chế độ "Tiếng Việt · Chỉ thuyết minh" bớt hẳn bỏ chữ và đọc sai.** Trên bộ phụ đề mẫu, chữ bị bỏ giảm từ 18,9% xuống 1,1%, chữ sai từ 7,9% xuống 4,6%.
+  - Lọc nền tốt hơn khi phụ đề nằm trên cảnh phim sáng.
+  - Không còn bỏ câu chỉ khác câu trước một chữ.
+  - Không còn mất câu ngắn khi thoại đổi nhanh.
+- **Đọc tiếp khi bạn chuyển sang cửa sổ khác,** miễn vùng phụ đề vẫn nhìn thấy trọn vẹn. Khi vùng này bị che hoặc cửa sổ phim thu nhỏ, ứng dụng tự dừng rồi tự tiếp tục.
+
+### Thay đổi
+- **Bản dịch gần đây** chỉ giữ 10 câu mới nhất.
+
+### Còn hạn chế
+- Vẫn có lúc đọc sai dấu, nhất là phụ đề chữ nhỏ trên nền sáng. Nên bật **Lọc nền cho phụ đề sáng** và kéo khung sát phụ đề.
+- Nếu xem phim trên trình duyệt, hãy để phim ở một cửa sổ riêng. Mở tab khác trong cùng cửa sổ sẽ làm ẩn phim nên ứng dụng không đọc được.
+
+### Cập nhật
+- Từ Beta 1 hoặc Beta 2: chọn **Cập nhật → Tải bản mới**. Tải xong, đóng ứng dụng, giải nén vào cùng vị trí và chọn thay thế tệp. Cài đặt được giữ nguyên.
+- Dùng lần đầu: giải nén vào đường dẫn ngắn, ví dụ `C:\VietTrans`, rồi mở `VietTrans Play 2\VietTransPlay2.exe`. Không chạy trực tiếp trong ZIP.
+
 ## v2.0.0-beta.2 — 22/12/2026
 
 **Chỉ cần tải một tệp `VietTrans-Portable.zip`.** Đã tích hợp 25 giọng VieNeu (15 Bắc, 2 Trung, 8 Nam), 10 giọng VIVOS và Yến Nhi. Tổng cộng 36 giọng đi kèm; giọng Windows tùy máy.

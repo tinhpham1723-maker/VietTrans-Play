@@ -1,4 +1,4 @@
-# 🎮 VietTrans Play 2 — v2.0.0-beta.2
+# 🎮 VietTrans Play 2 — v2.0.0-beta.3
 
 Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian thực. Chạy **ngoại tuyến**, **miễn phí**, không cần API trả phí.
 
@@ -13,12 +13,18 @@ Dịch và thuyết minh phụ đề game sang tiếng Việt theo thời gian t
 Trang phát hành: https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest
 Mã SHA-256 của bản Portable nằm trong `SHA256SUMS.txt` ở trang phát hành.
 
-## 🔄 Cập nhật từ Beta 1
+## 🔄 Cập nhật từ Beta 1, Beta 2
 
 - **Dùng lần đầu hoặc đang dùng bản cũ:** tải [bản Portable mới nhất](https://github.com/tinhpham1723-maker/VietTrans-Play/releases/latest/download/VietTrans-Portable.zip) ở trên. Đã có sẵn 36 giọng, không cần tải gói riêng.
-- **Từ Beta 1:** ứng dụng kiểm tra GitHub khi mở. Chọn **Có bản mới → Tải bản mới**. Sau khi kiểm tra SHA-256, ứng dụng mở thư mục chứa ZIP. Đóng VietTrans, giải nén vào cùng vị trí, chọn thay thế rồi mở lại `VietTransPlay2.exe`.
+- **Từ Beta 1 hoặc Beta 2:** ứng dụng kiểm tra GitHub khi mở. Chọn **Có bản mới → Tải bản mới**. Sau khi kiểm tra SHA-256, ứng dụng mở thư mục chứa ZIP. Đóng VietTrans, giải nén vào cùng vị trí, chọn thay thế rồi mở lại `VietTransPlay2.exe`.
 - Nhấn **Cập nhật** để kiểm tra thủ công hoặc tắt tự kiểm tra. Không có mạng vẫn dịch được.
 - Nhấn logo nổi để chỉnh nhanh phụ đề, giọng đọc và Auto Việt Hóa Menu. F9 chọn vùng phụ đề, F7 chọn vùng menu thủ công.
+
+## 🆕 Có gì mới trong Beta 3
+
+- **Đọc thuyết minh tiếng Việt bớt hẳn bỏ chữ và đọc sai:** lọc nền tốt hơn, không bỏ câu gần giống câu trước, không mất câu ngắn khi thoại nhanh.
+- **Đọc tiếp khi bạn chuyển sang cửa sổ khác,** miễn vùng phụ đề không bị che.
+- **Bản dịch gần đây** chỉ giữ 10 câu mới nhất.
 
 ## ✨ Có gì mới trong v2.0.0 Beta
 
